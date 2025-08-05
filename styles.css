@@ -1,0 +1,308 @@
+/* Base Reset */
+body, h1, h2, h3, p, a, ul, li {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  background-color: #4e2c0f;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.nav a {
+  color: #fff;
+  margin: 0 12px;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #f7931e;
+}
+
+.cta-btn {
+  background-color: #f7931e;
+  border: none;
+  padding: 10px 22px;
+  font-weight: 600;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #e67e00;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url(webcover.jpg) center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: #fff;
+}
+
+.hero-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  text-align: center;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  background-color: #f7931e;
+  border: none;
+  padding: 16px 36px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #e67e00;
+}
+
+/* PRODUCTS */
+.products {
+  background-color: #fff5ee;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 42px;
+  color: #4e2c0f;
+  margin-bottom: 50px;
+}
+
+.product-list {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product-card {
+  background: #fff;
+  width: 320px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  text-align: left;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.product-card img {
+  width: 100%;
+}
+
+.product-card h3 {
+  font-size: 24px;
+  color: #4e2c0f;
+  margin: 20px;
+}
+
+.product-card p {
+  font-size: 16px;
+  margin: 0 20px 20px;
+  color: #555;
+}
+
+.price {
+  display: block;
+  font-weight: 700;
+  font-size: 20px;
+  margin: 0 20px 20px;
+  color: #f7931e;
+}
+
+.product-card button {
+  background-color: #4e2c0f;
+  color: #fff;
+  border: none;
+  width: calc(100% - 40px);
+  margin: 0 20px 20px;
+  padding: 12px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.product-card button:hover {
+  background-color: #6b3c1a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .product-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+}
+
+/* FOOTER */
+.footer {
+  background-color: #4e2c0f;
+  color: #fff;
+  padding: 50px 0 20px;
+  margin-top: 80px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.footer-left h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  font-size: 14px;
+  color: #ddd;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 12px;
+  color: #fff;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #f7931e;
+}
+
+.footer-right {
+  flex: 1;
+  min-width: 250px;
+  text-align: right;
+}
+
+.footer-nav a {
+  display: inline-block;
+  margin-left: 15px;
+  font-size: 14px;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #f7931e;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 13px;
+  color: #ccc;
+  border-top: 1px solid #fff2;
+  padding-top: 15px;
+}
+
+/* Responsive footer */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-right {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .footer-nav a {
+    margin: 0 10px;
+  }
+}
